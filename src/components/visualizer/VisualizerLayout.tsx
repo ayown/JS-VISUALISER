@@ -70,27 +70,27 @@ export function VisualizerLayout() {
     }
 
     return (
-        <div className="p-4 space-y-4">
+        <div className="p-2 space-y-2">
             {/* Step Description */}
             <StepDescription />
 
             {/* Main Grid */}
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid grid-cols-2 gap-2">
                 {/* Left Column */}
-                <div className="space-y-4">
+                <div className="space-y-2">
                     <CallStack />
                     <ExecutionContext />
                 </div>
 
                 {/* Right Column */}
-                <div className="space-y-4">
+                <div className="space-y-2">
                     <EventLoop />
                     <WebAPIs />
                 </div>
             </div>
 
             {/* Queues Row */}
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid grid-cols-2 gap-2">
                 <MicrotaskQueue />
                 <TaskQueue />
             </div>

@@ -69,7 +69,7 @@ export function AnimatedCard({
             </div>
 
             {/* Content */}
-            <div className="p-4">
+            <div className="p-6">
                 {isEmpty ? (
                     <div className="text-center py-6 text-dark-muted text-sm">
                         {emptyMessage}

@@ -52,8 +52,9 @@ export function ExecutionContext() {
             accentColor="cyan"
             isEmpty={variables.length === 0}
             emptyMessage="No variables in scope"
+            style={{ minHeight: '350px' }}
         >
-            <div className="space-y-2 max-h-[250px] overflow-y-auto">
+            <div className="space-y-2 max-h-[250px] min-h-[150px] overflow-y-auto h-[180px]">
                 {activeContext && (
                     <div className="text-xs text-dark-muted mb-3 pb-2 border-b border-dark-border">
                         Scope: <span className="text-cyan-400">{activeContext.name}</span>
@@ -75,9 +76,9 @@ export function ExecutionContext() {
                         >
                             <div className="flex items-center gap-2">
                                 <span className={`text-xs px-1.5 py-0.5 rounded font-mono ${variable.kind === 'const' ? 'bg-purple-500/20 text-purple-400' :
-                                        variable.kind === 'let' ? 'bg-blue-500/20 text-blue-400' :
-                                            variable.kind === 'param' ? 'bg-green-500/20 text-green-400' :
-                                                'bg-amber-500/20 text-amber-400'
+                                    variable.kind === 'let' ? 'bg-blue-500/20 text-blue-400' :
+                                        variable.kind === 'param' ? 'bg-green-500/20 text-green-400' :
+                                            'bg-amber-500/20 text-amber-400'
                                     }`}>
                                     {variable.kind}
                                 </span>
